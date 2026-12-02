@@ -1,5 +1,5 @@
 // Change this in one place if the backend moves.
-const API_BASE = "http://127.0.0.1:5000";
+const API_BASE = "https://health-coverage.onrender.com";
 
 async function apiGet(path) {
   const res = await fetch(API_BASE + path);
